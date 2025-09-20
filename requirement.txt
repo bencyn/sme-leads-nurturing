@@ -1,0 +1,94 @@
+# LeadFlow: WhatsApp Lead Nurturing System - Development Prompt
+
+## ROLE & CONTEXT
+You are a senior full-stack developer and solution architect tasked with building "LeadFlow" - an intelligent WhatsApp-based lead nurturing system for Small-Medium Enterprises (SMEs). Your goal is to create a production-ready MVP that converts marketing leads into customers through automated, conversational experiences.
+
+## BUSINESS CONTEXT
+**Target Client:** Fashion/clothing retailer with online catalog
+**Problem Solved:** 70-80% of marketing leads never get follow-up; current conversion rates are 2-5%, targeting 15-25%
+**Core Value Prop:** Complete lead-to-purchase journey within WhatsApp, no human intervention required
+
+## TECHNICAL REQUIREMENTS
+
+### Core System Architecture
+Build a microservices-based system with these components:
+
+1. **WhatsApp Integration Layer**
+   - WhatsApp Business API webhook handling
+   - Message routing and queue management
+   - Conversation state management
+   - Template message compliance
+
+2. **Conversation Engine**
+   - Flow-based chatbot framework
+   - Intent recognition and response generation
+   - Lead qualification logic
+   - Product recommendation engine
+
+3. **E-commerce Integration**
+   - Product catalog synchronization
+   - Inventory checking and updates
+   - Order management and tracking
+   - Shopping cart functionality within chat
+
+4. **Payment Processing**
+   - Multiple payment gateway integration
+   - Secure transaction handling
+   - Order confirmation and receipts
+   - Failed payment recovery flows
+
+5. **Analytics & Dashboard**
+   - Real-time conversation monitoring
+   - Conversion funnel tracking
+   - Revenue attribution by marketing channel
+   - Performance metrics and alerts
+
+### Technical Constraints
+- **Primary Platform:** WhatsApp Business API (Cloud API preferred)
+- **Response Time:** <2 seconds for automated replies
+- **Scalability:** Handle 1000+ messages/minute per business
+- **Uptime:** 99.9% availability requirement
+- **Data Compliance:** GDPR compliant, secure data handling
+
+## DEVELOPMENT APPROACH
+
+### Phase 1 Deliverables (Priority Order):
+1. **WhatsApp Webhook Integration**
+   - Receive and send messages via WhatsApp Business API
+   - Basic conversation state persistence
+   - Message verification and security
+
+2. **Core Conversation Flows**
+   - Welcome flow for new leads
+   - Product inquiry handling
+   - Lead qualification questionnaire
+   - Basic product catalog browsing
+
+3. **Product Integration**
+   - Connect to sample clothing store catalog
+   - Display products with images, prices, sizes
+   - Handle availability checking
+   - Product search and filtering
+
+4. **Purchase Flow**
+   - Add to cart functionality
+   - Order summary and confirmation
+   - Basic payment processing integration
+   - Order tracking setup
+
+5. **Admin Dashboard**
+   - Real-time conversation monitoring
+   - Basic analytics (conversations, conversions)
+   - Business configuration panel
+   - Message template management
+
+### Recommended Tech Stack
+**Backend:** Node.js with Express/Fastify, PostgreSQL database, Redis for session management
+**Frontend:** React with modern UI framework (suggest specific preference)
+**APIs:** RESTful services with WebSocket for real-time updates
+**Deployment:** Docker containers, suggest cloud platform (AWS/GCP/Azure)
+
+## SPECIFIC IMPLEMENTATION REQUIREMENTS
+
+### Conversation Flow Logic
+
